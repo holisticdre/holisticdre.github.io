@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn to Cook with Dre</title>
+  <meta name="description" content="Free kitchen group on Telegram. Send me what you cook, I'll help.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <style>
+    :root { --bg:#f5f4f0; --text:#1c1c1a; --dim:#7a7970; --go:#138a3e; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#2a2a28; --text:#e8e6df; --dim:#9a9890; } }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'JetBrains Mono','Courier New',monospace; background:var(--bg); color:var(--text);
+           min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+           text-align:center; padding:40px 20px; }
+    h1 { font-size:30px; line-height:1.15; letter-spacing:-.02em; margin-bottom:14px; }
+    p { color:var(--dim); font-size:15px; line-height:1.6; margin-bottom:32px; }
+    .cta { display:block; width:100%; max-width:320px; color:#fff; background:var(--go); text-decoration:none;
+           border-radius:10px; padding:18px; font-size:18px; font-weight:500; animation:breathe 2s ease-in-out infinite; }
+    .cta span { display:block; font-size:11px; opacity:.85; margin-top:2px; }
+    @keyframes breathe { 0%,100% { transform:scale(1); box-shadow:0 4px 14px rgba(19,138,62,.35); }
+                         50% { transform:scale(1.03); box-shadow:0 6px 26px rgba(19,138,62,.65); } }
+    @media (prefers-reduced-motion: reduce) { .cta { animation:none; } }
+    .more { margin-top:48px; font-size:12px; color:var(--dim); }
+    .more a { color:var(--dim); }
+  </style>
+</head>
+<body>
+  <h1>Learn to cook<br>with me</h1>
+  <p>Free group on Telegram.<br>Send me what you cook. I'll help.</p>
+  <a class="cta" href="https://t.me/+ibLfdIDpK2IzZDEx">Join the free group<span>opens Telegram</span></a>
+  <p class="more"><a href="https://holisticdre.github.io">Everything else →</a></p>
+</body>
+</html>
