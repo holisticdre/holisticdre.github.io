@@ -11,25 +11,25 @@
     @media (prefers-color-scheme: dark) { :root { --bg:#2a2a28; --card:#333331; --text:#e8e6df; --dim:#9a9890; --line:#44443f; --paid:#e8e6df; --paidtext:#1c1c1a; } }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:'JetBrains Mono','Courier New',monospace; background:var(--bg); color:var(--text);
-           min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+           min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
            text-align:center; padding:48px 20px; }
     h1 { font-size:30px; line-height:1.15; letter-spacing:-.02em; margin-bottom:12px; }
-    .sub { color:var(--dim); font-size:15px; line-height:1.6; margin-bottom:32px; }
+    .sub { color:var(--dim); font-size:15px; line-height:1.44; margin-bottom:16px; }
 
     .paths { display:grid; gap:16px; width:100%; max-width:400px; }
     @media (min-width:760px) {  h1 { font-size:40px; } }
 
-    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 20px;
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 20px 20px;
             display:flex; flex-direction:column; text-align:left; }
     .tag { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); margin-bottom:8px; }
-    .card h2 { font-size:20px; line-height:1.3; margin-bottom:10px; }
+    .card h2 { font-size:20px; line-height:1.25; margin-bottom:4px; }
     .card h2 small { font-size:13px; font-weight:400; color:var(--dim); white-space:nowrap; }
-    .price { font-size:20px; font-weight:700; margin-bottom:12px; }
+    .price { font-size:20px; font-weight:700; margin-bottom:8px; padding-left:14px; }
     .price .was { color:var(--dim); font-weight:400; margin-left:6px; }
-    .card ul { list-style:none; font-size:13px; line-height:1.7; color:var(--dim); margin-bottom:18px; flex:1; }
+    .card ul { list-style:none; font-size:13px; line-height:1.53; color:var(--dim); margin-bottom:14px; flex:1; padding-left:14px; }
     .card li::before { content:"✓ "; color:var(--go); }
 
-    .btn { display:block; text-align:center; text-decoration:none; border-radius:10px; padding:15px; font-size:16px; font-weight:500; }
+    .btn { display:block; width:60%; margin:0 auto; text-align:center; text-decoration:none; border-radius:10px; padding:12px; font-size:16px; font-weight:500; }
     .btn span { display:block; font-size:11px; opacity:.8; margin-top:2px; font-weight:400; }
     .free .btn { background:var(--go); color:#fff; animation:breathe 2s ease-in-out infinite; }
     .paid { border-color:var(--text); }
@@ -44,12 +44,12 @@
             border:1px solid var(--line); border-radius:999px; color:var(--text); text-decoration:none; font-size:14px; }
     .more:hover { border-color:var(--text); }
     .more svg { width:18px; height:18px; }
-    .vsl { width:100%; max-width:400px; aspect-ratio:16/9; border:1px dashed var(--line); border-radius:14px; margin-bottom:20px;
+    .vsl { width:80%; max-width:320px; aspect-ratio:16/9; cursor:pointer; border:1px dashed var(--line); border-radius:14px; margin-bottom:16px;
            display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--dim); font-size:13px; }
     .vsl .play { width:52px; height:52px; border-radius:50%; background:var(--card); display:grid; place-items:center; font-size:18px; color:var(--text); }
     h1, .btn, .more { white-space:nowrap; }
-    @media (min-width:800px) { .paths { grid-template-columns:1fr 1fr; max-width:760px; gap:20px; } .vsl { max-width:760px; } }
-    .doors { width:100%; max-width:400px; margin-top:40px; display:grid; gap:10px; }
+    @media (min-width:800px) { .paths { grid-template-columns:1fr 1fr; max-width:760px; gap:20px; } .vsl { max-width:608px; } }
+    .doors { width:100%; max-width:400px; margin-top:28px; display:grid; gap:10px; }
     @media (min-width:800px) { .doors { max-width:760px; grid-template-columns:1fr 1fr; } }
     .doors a { display:flex; justify-content:center; gap:10px; align-items:center; text-align:center; text-decoration:none; color:var(--text);
                border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
@@ -59,6 +59,10 @@
     .doors svg { width:18px; height:18px; flex:none; }
     .socials { display:flex; justify-content:center; gap:22px; margin-top:28px; width:100%; max-width:400px;
                border:1px solid var(--line); border-radius:12px; padding:14px 18px; }
+    .socials img { width:30px; height:30px; border-radius:22%; object-fit:cover; display:block; }
+
+    .socials { display:flex !important; justify-content:center; gap:22px; margin:36px auto 0 !important; border:none !important; padding:0 !important; width:auto !important; max-width:none !important; border-radius:0 !important; }
+    .socials a { padding:0 !important; margin:0 !important; }
     .socials img { width:30px; height:30px; border-radius:22%; object-fit:cover; display:block; }
   </style>
 </head>
@@ -78,7 +82,7 @@
         <li>I'll help you make it better</li>
         <li>Recipes + kitchen guides</li>
       </ul>
-      <a class="btn" href="https://t.me/+ibLfdIDpK2IzZDEx"><svg class="tg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#229ED9" d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.2-.9z"/></svg>Join the group</a>
+      <a class="btn" href="https://t.me/+ibLfdIDpK2IzZDEx"><svg class="tg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#229ED9" d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.2-.9z"/></svg>Join</a>
     </div>
 
     <div class="card paid">
