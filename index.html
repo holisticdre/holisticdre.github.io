@@ -16,8 +16,8 @@
     h1 { font-size:30px; line-height:1.15; letter-spacing:-.02em; margin-bottom:12px; }
     .sub { color:var(--dim); font-size:15px; line-height:1.6; margin-bottom:32px; }
 
-    .paths { display:grid; gap:16px; width:100%; max-width:360px; }
-    @media (min-width:760px) { .paths { grid-template-columns:1fr 1fr; max-width:760px; gap:20px; } h1 { font-size:40px; } }
+    .paths { display:grid; gap:16px; width:100%; max-width:400px; }
+    @media (min-width:760px) {  h1 { font-size:40px; } }
 
     .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 20px;
             display:flex; flex-direction:column; text-align:left; }
@@ -25,7 +25,7 @@
     .card h2 { font-size:20px; line-height:1.3; margin-bottom:10px; }
     .card h2 small { font-size:13px; font-weight:400; color:var(--dim); white-space:nowrap; }
     .price { font-size:20px; font-weight:700; margin-bottom:12px; }
-    .price s { color:var(--dim); font-weight:400; font-size:15px; margin-right:6px; }
+    .price .was { color:var(--dim); font-weight:400; margin-left:6px; }
     .card ul { list-style:none; font-size:13px; line-height:1.7; color:var(--dim); margin-bottom:18px; flex:1; }
     .card li::before { content:"✓ "; color:var(--go); }
 
@@ -35,7 +35,7 @@
     .paid { border-color:var(--text); }
     .paid .btn { background:var(--paid); color:var(--paidtext); }
     .btn .tg { width:18px; height:18px; vertical-align:-3px; margin-right:8px; }
-    .price .free { font-size:14px; font-weight:400; color:var(--dim); }
+    
     .soon { pointer-events:none; opacity:.55; }
     @keyframes breathe { 0%,100% { box-shadow:0 4px 14px rgba(19,138,62,.30); } 50% { box-shadow:0 6px 24px rgba(19,138,62,.60); } }
     @media (prefers-reduced-motion: reduce) { .free .btn { animation:none; } }
@@ -44,16 +44,23 @@
             border:1px solid var(--line); border-radius:999px; color:var(--text); text-decoration:none; font-size:14px; }
     .more:hover { border-color:var(--text); }
     .more svg { width:18px; height:18px; }
+    .vsl { width:100%; max-width:400px; aspect-ratio:16/9; border:1px dashed var(--line); border-radius:14px; margin-bottom:20px;
+           display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--dim); font-size:13px; }
+    .vsl .play { width:52px; height:52px; border-radius:50%; background:var(--card); display:grid; place-items:center; font-size:18px; color:var(--text); }
+    h1, .btn, .more { white-space:nowrap; }
   </style>
 </head>
 <body>
   <h1>Learn to cook<br>with me</h1>
   <p class="sub">Cooking was never meant to be a chore.<br>It's a joy, a money saver,<br>and the ultimate health hack.</p>
 
+  <!-- VSL: replace the placeholder with a YouTube embed (iframe) when the video exists -->
+  <div class="vsl"><div class="play">▶</div><span>Video coming soon</span></div>
+
   <div class="paths">
     <div class="card free">
       <h2>The Kitchen Table</h2>
-      <div class="price">$0 <span class="free">free</span></div>
+      <div class="price">$0 <span class="was">free</span></div>
       <ul>
         <li>Send what you cook</li>
         <li>I'll help you make it better</li>
@@ -64,7 +71,7 @@
 
     <div class="card paid">
       <h2>Cook With Me <small>(1-on-1 · 1 week)</small></h2>
-      <div class="price"><s>$297</s>$97</div>
+      <div class="price">$97 <s class="was">$297</s></div>
       <ul>
         <li>3 calls with me, in your kitchen</li>
         <li>DM me all week</li>
@@ -78,5 +85,9 @@
   <a class="more" href="/me/">Everything I've tested
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
   </a>
+<script>
+  /* narrow phones: scale the whole page down instead of wrapping lines */
+  (function(){var M=380;function f(){var w=document.documentElement.clientWidth;document.documentElement.style.zoom=w<M?(w/M):"";}f();addEventListener("resize",f);})();
+</script>
 </body>
 </html>
