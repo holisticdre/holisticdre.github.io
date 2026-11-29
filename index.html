@@ -7,7 +7,7 @@
   <meta name="description" content="Learn to cook with me. Free Telegram group, or a 1-on-1 week in your kitchen.">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap">
   <style>
-    :root { --bg:#f7f0e1; --card:#efe5cf; --text:#1c1c1a; --dim:#7a7263; --line:#dccfb2; --go:#138a3e; --paid:#1c1c1a; --paidtext:#f7f0e1; }
+    :root { --bg:#efe2c4; --card:#e6d3ad; --text:#1c1c1a; --dim:#75664c; --line:#cfb88c; --go:#138a3e; --paid:#1c1c1a; --paidtext:#efe2c4; }
     @media (prefers-color-scheme: no-dark-wanted) { :root { --bg:#2b2721; --card:#35302a; --text:#ece6da; --dim:#a39a8b; --line:#4a4339; --paid:#e8e6df; --paidtext:#1c1c1a; } }
     * { box-sizing:border-box; margin:0; padding:0; }
     body { font-family:'JetBrains Mono','Courier New',monospace; background:var(--bg); color:var(--text);
@@ -61,11 +61,13 @@
     .socials { display:flex !important; justify-content:center; gap:22px; margin:28px auto 0 !important; border:none !important; padding:0 !important; width:auto !important; max-width:none !important; border-radius:0 !important; }
     .socials a { padding:0 !important; margin:0 !important; }
     .socials img { width:30px; height:30px; border-radius:22%; object-fit:cover; display:block; }
+  .for { font-size:12px; color:var(--dim); margin:0 0 6px; }
+    .promise { font-size:13px; line-height:1.45; margin:0 0 8px; padding-left:14px; }
   </style>
 </head>
 <body>
   <h1>Learn to cook<br>with me</h1>
-  <p class="sub">Cooking was never meant to be a chore.</p>
+  <p class="sub">It was never meant to be a chore.</p>
 
   <!-- VSL: replace the placeholder with a YouTube embed (iframe) when the video exists -->
   <div class="vsl"><div class="play">▶</div><span>Video coming soon</span></div>
@@ -84,11 +86,15 @@
 
     <div class="card paid">
       <h2>Cook With Me <small>(1-on-1 · 1 week)</small></h2>
+      <p class="for">For anyone who doesn't know where to start.</p>
       <div class="price">$97 <s class="was">$297</s></div>
+      <p class="promise">3 meals you can cook on your own, in 1 week.</p>
       <ul>
-        <li>3 calls with me, in your kitchen</li>
-        <li>DM me all week</li>
-        <li>All my kitchen guides</li>
+        <li>Day 1: kitchen check + shopping list</li>
+        <li>Day 3: we cook together (video)</li>
+        <li>Day 6: you cook it, I watch and coach</li>
+        <li>DM me all week + all my kitchen guides</li>
+        <li>Check-in 2 weeks later</li>
       </ul>
       <!-- STRIPE_LINK: replace href and remove class "soon" when the Stripe Payment Link exists -->
       <a class="btn soon" href="#">Coming soon</a>
