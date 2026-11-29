@@ -17,7 +17,7 @@
     .sub { color:var(--dim); font-size:15px; line-height:1.4; margin-bottom:12px; }
 
     .paths { display:grid; gap:12px; width:100%; max-width:400px; }
-    @media (min-width:760px) {  h1 { font-size:40px; } }
+    
 
     .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 20px 16px;
             display:flex; flex-direction:column; text-align:left; }
@@ -63,11 +63,14 @@
     .socials img { width:30px; height:30px; border-radius:22%; object-fit:cover; display:block; }
   .for { font-size:12px; color:var(--dim); margin:0 0 6px; }
     .promise { font-size:13px; line-height:1.45; margin:0 0 8px; padding-left:14px; }
+      h1 { font-size:30px !important; font-weight:700 !important; line-height:1.15; letter-spacing:-.02em; }
+    .btn, .doors a { font-size:17px !important; font-weight:700 !important; }
+    .promise { margin-bottom:14px !important; color:var(--dim); }
   </style>
 </head>
 <body>
-  <h1>Learn to cook<br>with me</h1>
-  <p class="sub">It was never meant to be a chore.</p>
+  <h1>Learn to Cook…</h1>
+  <p class="sub">it was never meant to be a chore.</p>
 
   <!-- VSL: replace the placeholder with a YouTube embed (iframe) when the video exists -->
   <div class="vsl"><div class="play">▶</div><span>Video coming soon</span></div>
@@ -86,16 +89,8 @@
 
     <div class="card paid">
       <h2>Cook With Me <small>(1-on-1 · 1 week)</small></h2>
-      <p class="for">For anyone who doesn't know where to start.</p>
       <div class="price">$97 <s class="was">$297</s></div>
-      <p class="promise">3 meals you can cook on your own, in 1 week.</p>
-      <ul>
-        <li>Day 1: kitchen check + shopping list</li>
-        <li>Day 3: we cook together (video)</li>
-        <li>Day 6: you cook it, I watch and coach</li>
-        <li>DM me all week + all my kitchen guides</li>
-        <li>Check-in 2 weeks later</li>
-      </ul>
+      <p class="promise">Your personal trainer, for the kitchen.</p>
       <!-- STRIPE_LINK: replace href and remove class "soon" when the Stripe Payment Link exists -->
       <a class="btn soon" href="#">Coming soon</a>
     </div>
