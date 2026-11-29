@@ -26,17 +26,17 @@
     .card h2 small { font-size:13px; font-weight:400; color:var(--dim); white-space:nowrap; }
     .price { font-size:20px; font-weight:700; margin-bottom:8px; padding-left:14px; }
     .price .was { color:var(--dim); font-weight:400; margin-left:6px; }
-    .card ul { list-style:none; font-size:13px; line-height:1.53; color:var(--dim); margin-bottom:14px; flex:1; padding-left:4px; }
+    .card ul { list-style:none; font-size:13px; line-height:1.38; color:var(--dim); margin-bottom:14px; flex:1; padding-left:4px; }
     .card li::before { content:"✓"; color:var(--go); font-size:17px; font-weight:700; margin-right:7px; }
 
     .btn { display:block; width:60%; margin:0 auto; text-align:center; text-decoration:none; border-radius:10px; padding:12px; font-size:17.5px; font-weight:700; }
     .btn span { display:block; font-size:11px; opacity:.8; margin-top:2px; font-weight:400; }
     .free .btn { background:#229ED9; color:#fff; animation:breathe 2s ease-in-out infinite; }
     .paid { border-color:var(--text); }
-    .paid .btn { background:var(--paid); color:var(--paidtext); }
+    .paid .btn { background:#138a3e; color:#fff; }
     .btn .tg { width:22px; height:22px; vertical-align:-5px; margin-right:8px; }
     
-    .soon { pointer-events:none; opacity:.55; }
+    .soon { pointer-events:none; opacity:.85; }
     @keyframes breathe { 0%,100% { box-shadow:0 4px 14px rgba(34,158,217,.30); } 50% { box-shadow:0 6px 24px rgba(34,158,217,.60); } }
     @media (prefers-reduced-motion: reduce) { .free .btn { animation:none; } }
 
@@ -48,7 +48,7 @@
            display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--dim); font-size:13px; }
     .vsl .play { width:52px; height:52px; border-radius:50%; background:var(--card); display:grid; place-items:center; font-size:18px; color:var(--text); }
     h1, .btn, .more { white-space:nowrap; }
-    @media (min-width:800px) { .paths, .vsl { max-width:520px; } }
+    @media (min-width:800px) { .paths { grid-template-columns:1fr 1fr; max-width:760px; gap:16px; } .vsl { max-width:760px; } }
     .doors { width:100%; max-width:300px; margin:24px auto 0; display:grid; gap:10px; }
     .doors a { position:relative; display:block; text-align:center; text-decoration:none; color:var(--text);
                border:1px solid var(--line); border-radius:12px; padding:13px 40px; font-size:16px; font-weight:500; }
@@ -63,10 +63,11 @@
     .socials img { width:30px; height:30px; border-radius:22%; object-fit:cover; display:block; }
   .for { font-size:12px; color:var(--dim); margin:0 0 6px; }
     .promise { font-size:13px; line-height:1.45; margin:0 0 8px; padding-left:14px; }
-      h1 { font-family:'JetBrains Mono','Courier New',monospace !important; font-size:37px !important; font-weight:700 !important; line-height:1.15 !important; letter-spacing:-.02em !important; margin-top:20px !important; }
+      h1 { font-family:'JetBrains Mono','Courier New',monospace !important; font-size:37px !important; font-weight:700 !important; line-height:1.15 !important; letter-spacing:-.02em !important; margin-top:15px !important; }
     .btn, .doors a { font-size:17px !important; font-weight:700 !important; }
     .promise { margin-bottom:14px !important; color:var(--dim); }
-  </style>
+  @media (min-width:800px) { h1, .name { margin-top:44px !important; } }
+</style>
 </head>
 <body>
   <h1>Learn to Cook…</h1>
@@ -93,7 +94,7 @@
       <ul>
         <li>Your personal trainer, for the kitchen</li>
         <li>Cook without needing recipes</li>
-        <li>Eat better, spend less</li>
+        <li>Save $1000s per year</li>
       </ul>
       <!-- STRIPE_LINK: replace href and remove class "soon" when the Stripe Payment Link exists -->
       <a class="btn soon" href="#">Coming soon</a>
