@@ -67,14 +67,16 @@
     .btn, .doors a { font-size:17px !important; font-weight:700 !important; }
     .promise { margin-bottom:14px !important; color:var(--dim); }
   @media (min-width:800px) { h1, .name { margin-top:44px !important; } }
-</style>
+.vsl.vid { border:none; overflow:hidden; background:#000; display:block; cursor:auto; }
+    .vsl.vid iframe { width:100%; height:100%; border:0; display:block; }
+  </style>
 </head>
 <body>
   <h1>Learn to Cook…</h1>
   <p class="sub">it was never meant to be a chore.</p>
 
   <!-- VSL: replace the placeholder with a YouTube embed (iframe) when the video exists -->
-  <div class="vsl"><div class="play">▶</div><span>Video coming soon</span></div>
+  <div class="vsl vid"><iframe src="https://www.youtube-nocookie.com/embed/pqVc7fbadcI?rel=0&playsinline=1" title="Learn to Cook" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
 
   <div class="paths">
     <div class="card free">
