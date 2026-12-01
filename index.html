@@ -57,7 +57,7 @@
            display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--dim); font-size:13px; }
     .vsl .play { width:52px; height:52px; border-radius:50%; background:var(--card); display:grid; place-items:center; font-size:18px; color:var(--text); }
     h1, .btn, .more { white-space:nowrap; }
-    @media (min-width:800px) { .paths { grid-template-columns:1fr 1fr; max-width:760px; gap:16px; } .vsl { max-width:760px; } }
+    @media (min-width:800px) { .paths { grid-template-columns:1fr; max-width:760px; gap:16px; } .vsl { max-width:760px; } }
     .doors { width:100%; max-width:300px; margin:24px auto 0; display:grid; gap:10px; }
     .doors a { position:relative; display:block; text-align:center; text-decoration:none; color:var(--text);
                border:1px solid var(--line); border-radius:12px; padding:13px 40px; font-size:16px; font-weight:500; }
@@ -99,6 +99,7 @@
       <a class="btn" href="https://t.me/+ibLfdIDpK2IzZDEx"><svg class="tg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#229ED9" d="M5.4 11.8l11.6-4.5c.5-.2 1 .1.8.9l-2 9.3c-.1.6-.5.8-1.1.5l-3-2.2-1.4 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.6-5c.2-.2 0-.3-.4-.1l-6.9 4.3-3-.9c-.6-.2-.7-.6.2-.9z"/></svg>Join</a>
     </div>
 
+    <!-- PAUSED 2026-12-01: Cook With Me card hidden to keep focus on the free group. Restore by uncommenting.
     <div class="card paid">
       <h2>Cook With Me <small>(1-on-1 · 1 week)</small></h2>
       <div class="price">$97 <s class="was">$297</s></div>
@@ -107,9 +108,10 @@
         <li>Cook without needing recipes</li>
         <li>Save $1000s per year</li>
       </ul>
-      <!-- STRIPE_LINK: replace href and remove class "soon" when the Stripe Payment Link exists -->
+      <!~~ STRIPE_LINK: replace href and remove class "soon" when the Stripe Payment Link exists ~~>
       <a class="btn soon" href="#">Coming soon</a>
     </div>
+    -->
   </div>
 
   <div class="doors">
